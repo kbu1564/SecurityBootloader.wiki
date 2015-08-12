@@ -167,4 +167,5 @@ Syncing disks.
        # qemu-system-i386 brdisk-img.raw -serial stdio
   ```
 
-  
+  ### 결과 
+  ![결과](https://cvws.icloud-content.com/B/AX6ejZwbHJokacz6B4dfodrzRMtyAU6vnwgX4J3MRb-wlQix2hsb3MF8/%EC%BA%A1%EC%B2%98.PNG?o=AvEXUXLyxtXBtG4sCYVZDcSHZJ9PnbnlXnRg5MNgmijC&v=1&x=3&a=BVGeO1AvMck_A-sHLQ&e=1439372795&k=tb5p2_B9fPGqf-w80t5cpg&fl=&r=b00f776a-5f44-f42e-2375-86b4b2b98ba9-1&ckc=com.apple.clouddocs&ckz=com.apple.CloudDocs&z=https%3A%2F%2Fp23-content.icloud.com&s=6b1UpkJIWoAGPsvURJsZHLr6-EE&cd=i)
