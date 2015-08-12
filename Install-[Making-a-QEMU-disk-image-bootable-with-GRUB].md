@@ -1,4 +1,4 @@
-### Grub based Security Multi-Bootloader System 
+### Making a QEMU disk image bootable with GRUB
 
  - 운영환경 : ubuntu 14.04
  
