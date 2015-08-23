@@ -1,5 +1,4 @@
-## Grub based Security Multi-Bootloader System introduction
-
+   <img width="702" alt="2015-08-23 10 42 52"            src="https://cloud.githubusercontent.com/assets/9815703/9428402/71773bb8-49e8-11e5-9a9c-914cc9b7a215.png">
 
 ## 운영환경 및 관련정보
 1. Security Multi-Bootloader 운영환경 : ubuntu 14.04
