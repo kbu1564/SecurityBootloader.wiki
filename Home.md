@@ -1,5 +1,3 @@
-## Grub based Security Multi-Bootloader System
-
 ## Grub based Security Multi-Bootloader System introduction
 
 
