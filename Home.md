@@ -28,6 +28,6 @@
  
   <img width="418" alt="2015-08-17 3 02 57" src="https://cloud.githubusercontent.com/assets/9815703/9298889/540f57aa-44f1-11e5-8dee-c61dea043848.png">
 
-2. Background service / 안드로이드 Notification 알림 
+2. Background service / Android Notification service Notice 
    
    누군가 컴퓨터를 부팅시 Notification 알림으로 알려주고 사용자가 확인후 컴퓨터 제어!
