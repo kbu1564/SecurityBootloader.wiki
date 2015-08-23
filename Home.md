@@ -7,10 +7,10 @@
 4. [중계서버 관련 사항](https://github.com/kbu1564/SecurityBootloader/issues/19)
 5. [Android 관련 사항](https://github.com/kbu1564/SecurityBootloader/issues/17)
 
-### 중계서버 UML
+## 중계서버 UML
 ![kakaotalk_20150820_025840542](https://cloud.githubusercontent.com/assets/10061834/9364460/7422fb44-46e7-11e5-87d9-b78985b443d5.jpg)
   
-### Android 기능 
+## Android 기능 
 
 1. 컴퓨터 제어기능 (종료 / 실행)
  
