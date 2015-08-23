@@ -14,8 +14,9 @@
 5. [Android 관련 사항](https://github.com/kbu1564/SecurityBootloader/issues/17)
 
 ## License
- [GPL3.0](https://github.com/kbu1564/SecurityBootloader/blob/develop/LICENSE)
- [GNU](https://www.gnu.org/licenses/licenses.html)
+   - [GPL3.0](https://github.com/kbu1564/SecurityBootloader/blob/develop/LICENSE)
+
+   - [GNU](https://www.gnu.org/licenses/licenses.html)
 
 ## Systme architecture
 
