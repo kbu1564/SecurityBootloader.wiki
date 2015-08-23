@@ -68,3 +68,5 @@ INTERFACES="br0"
 - grub > net_nslookup www.pj-room.com
 - 222.122.81.58
 - grub >
+
+참고 이슈#7
