@@ -1,4 +1,4 @@
-## Grub based Security Multi-Bootloader Syste
+## Grub based Security Multi-Bootloader System
 
 1. Security Multi-Bootloader 운영환경 : ubuntu 14.04
 2. Security Mulit-Bootloader App version API 17 : Android 4.2 (Jelly Bean)
