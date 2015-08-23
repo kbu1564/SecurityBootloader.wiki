@@ -13,6 +13,10 @@
 4. [중계서버 관련 사항](https://github.com/kbu1564/SecurityBootloader/issues/19)
 5. [Android 관련 사항](https://github.com/kbu1564/SecurityBootloader/issues/17)
 
+## Systme architecture
+
+<img width="776" alt="2015-08-23 10 55 47" src="https://cloud.githubusercontent.com/assets/9815703/9428483/28d414ce-49ea-11e5-8c07-4179368a2b94.png">
+
 ## 중계서버 UML
 ![kakaotalk_20150820_025840542](https://cloud.githubusercontent.com/assets/10061834/9364460/7422fb44-46e7-11e5-87d9-b78985b443d5.jpg)
   
