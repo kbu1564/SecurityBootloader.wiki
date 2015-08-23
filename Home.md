@@ -8,6 +8,7 @@
 [@kbu1564](https://github.com/kbu1564)
 [@GangHoyong](https://github.com/GangHoyong)
 [@JuHyun Yu](https://github.com/formfoxk)
+[@@kimhajin](https://github.com/kimhajin)
 
 ## Development operating environment and Related matters
 1. Security Multi-Bootloader development operating environment : ubuntu 14.04 / Grub
