@@ -20,9 +20,9 @@
 ## Proxy Server UML
 ![kakaotalk_20150820_025840542](https://cloud.githubusercontent.com/assets/10061834/9364460/7422fb44-46e7-11e5-87d9-b78985b443d5.jpg)
   
-## Android App function 
+## Android App Function 
 
-1. 컴퓨터 제어기능 (종료 / 실행)
+1. Computer Control Function (Close / Run)
  
  <img width="418" alt="2015-08-17 3 02 38" src="https://cloud.githubusercontent.com/assets/9815703/9298888/540e7ff6-44f1-11e5-845a-ae2700a775ff.png"> 
  
