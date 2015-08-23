@@ -69,4 +69,4 @@ INTERFACES="br0"
 - 222.122.81.58
 - grub >
 
-참고 이슈#7
+[참고 Issues #7](https://github.com/kbu1564/SecurityBootloader/issues/15)
