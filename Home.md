@@ -9,9 +9,9 @@
 1. Security Multi-Bootloader 운영환경 : ubuntu 14.04 / Grub
 2. Security Mulit-Bootloader App Version API 17 : Android 4.2 (Jelly Bean)
 3. [Grub 시작 문자열 구성 변경 및 함수 호출 스택](https://github.com/kbu1564/SecurityBootloader/issues/3)
-4. [Network 관련 사항](https://github.com/kbu1564/SecurityBootloader/issues/7)
-4. [중계서버 관련 사항](https://github.com/kbu1564/SecurityBootloader/issues/19)
-5. [Android 관련 사항](https://github.com/kbu1564/SecurityBootloader/issues/17)
+4. [Network related matters](https://github.com/kbu1564/SecurityBootloader/issues/7)
+4. [Proxy Server related matters](https://github.com/kbu1564/SecurityBootloader/issues/19)
+5. [Android related matters](https://github.com/kbu1564/SecurityBootloader/issues/17)
 
 ## License
    - [GPL3.0](https://github.com/kbu1564/SecurityBootloader/blob/develop/LICENSE)
