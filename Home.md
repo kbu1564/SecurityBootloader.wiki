@@ -1,5 +1,9 @@
 ## Grub based Security Multi-Bootloader System
 
+## Grub based Security Multi-Bootloader System introduction
+
+
+## 운영환경 및 관련정보
 1. Security Multi-Bootloader 운영환경 : ubuntu 14.04
 2. Security Mulit-Bootloader App version API 17 : Android 4.2 (Jelly Bean)
 3. [Grub 시작 문자열 구성 변경 및 함수 호출 스택](https://github.com/kbu1564/SecurityBootloader/issues/3)
